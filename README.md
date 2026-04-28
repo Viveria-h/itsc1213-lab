@@ -25,9 +25,16 @@ cd problemsolvef
 
 Look through the files and answer the following questions:
 1. What files are included in the repository?
+    AQueue, Main, Node, and a .gitignore
 2. When was the first commit committed?
+    Mon Apr 20 10:16:12 2026
 3. What is the hash of the second commit?
+    52d68fde031b1ed577591c382bdd8827e5a2d650
 4. What is the message of the most recent commit?
+    add readme
+5. Information on Alan Turing.
+    Alan Turing was a British mathematician and computer scientist who is widley considered on of the fathers of modern computing.
+
 
 ## Task C - Implement the linked list
 
